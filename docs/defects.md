@@ -32,11 +32,13 @@ The tab bar of the main area, the selected tab and the strip under the tab bar
   - root-cause: 2026-10-07T17:25:19Z @kj the three inset box-shadow segments overlap in the top corners, two layers of alpha 0.28
   - log: 2026-10-07T17:25:19Z @kj added
   - log: 2026-10-07T17:28:14Z @kj closed: fixed: the gold line is one ring again; a 1px line in the strip colour covers its bottom segment
-- [ ] `DEF-TABS-5` **Label of an unselected coloured tab is under contrast 4.5** - MEDIUM; unselected tab coloured by `jupyterlab_colourful_tab_extension`: label `#a39373` on the fill reads rose 3.83, peach 3.32, lemon 2.94, mint 3.06, sky 3.91, lavender 3.91; project rule is 4.5; present before 1.0.5; `style/mechanicum.css`
+- [x] `DEF-TABS-5` **Label of an unselected coloured tab is under contrast 4.5** - MEDIUM; unselected tab coloured by `jupyterlab_colourful_tab_extension`: label `#a39373` on the fill reads rose 3.83, peach 3.32, lemon 2.94, mint 3.06, sky 3.91, lavender 3.91; project rule is 4.5; present before 1.0.5; `style/mechanicum.css`
+  - evidence: HEAD c340908; rule style/mechanicum.css:166-169 .lm-DockPanel-tabBar .lm-TabBar-tab[class*='jp-colourful-tab-']:not(.lm-mod-current){color:var(--jp-ui-font-color1)}; recomputed contrasts rose 6.41, peach 5.55, lemon 4.91, mint 5.12, sky 6.55, lavender 6.54, min 4.91 >= 4.5; repro: Mechanicum theme, colour a terminal tab, select another tab, label now reads at >= 4.5
   - repro: Mechanicum theme, right-click a terminal tab, Tab Colour, Yellow, select another tab, compare the label colour with the tab fill
   - test-tags: MANUAL
   - root-cause: 2026-10-07T17:25:19Z @kj label colour is `--jp-ui-font-color2`, chosen for the uncoloured fill `#1d1312` (6.05); the extension's unselected fills are lighter
   - log: 2026-10-07T17:25:19Z @kj added
+  - log: 2026-12-03T17:09:45Z @kj closed
 
 ## Terminal `TERM`
 
