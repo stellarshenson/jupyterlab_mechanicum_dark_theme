@@ -143,6 +143,7 @@ body > * {
 
 .lm-Menu-item[data-type='separator'] > div::after {
   border-top: 1px dashed var(--mech-gold-dark);
+  mix-blend-mode: normal;
 }
 
 /* ---------------------------------------------------------------------------
