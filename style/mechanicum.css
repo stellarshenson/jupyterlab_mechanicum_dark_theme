@@ -160,6 +160,14 @@ body > * {
   letter-spacing: 0.03em;
 }
 
+/* a tab coloured by jupyterlab_colourful_tab_extension sits on one of its six lighter fills;
+   --jp-ui-font-color2 is tuned to the uncoloured iron (6.05 on #1d1312) and drops to 2.94 on
+   lemon, so the label takes the primary text colour (4.91 on the lightest fill, lemon) */
+.lm-DockPanel-tabBar
+  .lm-TabBar-tab[class*='jp-colourful-tab-']:not(.lm-mod-current) {
+  color: var(--jp-ui-font-color1);
+}
+
 .lm-DockPanel-tabBar .lm-TabBar-tab:hover:not(.lm-mod-current) {
   background: var(--mech-crimson-dark);
   color: var(--jp-ui-font-color0);
