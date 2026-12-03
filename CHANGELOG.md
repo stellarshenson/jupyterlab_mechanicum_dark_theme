@@ -2,6 +2,13 @@
 
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## [1.0.16] - 2026-12-03
+
+### Fixed
+
+- Menu group dividers use the reference divider's colour with normal blending, in place of the near-black multiplied line. JupyterLab core sets `mix-blend-mode: multiply` on the separator, which multiplied the theme's gold dashed seam against the dark menu; Mechanicum keeps its gold dashed seam and gains normal blending
+- The label of an unselected tab coloured by `jupyterlab_colourful_tab_extension` reads at a contrast of at least 4.5 on the extension's six fills, up from 2.94 on lemon (`DEF-TABS-5`)
+
 ## [1.0.15] - 2026-11-03
 
 ### Changed
