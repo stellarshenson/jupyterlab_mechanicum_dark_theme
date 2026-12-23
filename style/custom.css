@@ -145,4 +145,10 @@ fix: annoying problem of almost invisible text in stderr */
   scrollbar-width: thin;
 }
 
+/* override - hide the scrollbar xterm.js 6.1 (JupyterLab 4.7) draws inside each terminal,
+ * beside the browser's own; the mouse wheel and Shift+PageUp still scroll the history */
+.xterm .xterm-scrollable-element > .xterm-scrollbar {
+  display: none !important;
+}
+
 /* EOF */
