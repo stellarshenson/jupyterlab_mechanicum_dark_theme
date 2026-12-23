@@ -2,6 +2,16 @@
 
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## [1.0.18] - 2026-12-23
+
+### Changed
+
+- Upgrade to extension template v4.7.0 and Makefile 1.50
+
+### Fixed
+
+- Terminals in JupyterLab 4.7 no longer show a second scrollbar beside the browser's own. The hidden bar was the one that could be dragged: scroll the terminal history with the mouse wheel or Shift+PageUp
+
 ## [1.0.16] - 2026-12-03
 
 ### Fixed
